@@ -58,6 +58,12 @@ Clients that support MCP sign in (OAuth) can connect with the URL alone and log 
 
 Results cost 0.3 to 1.5 cents each, billed to your Apify account at the actor's Store price, and each run carries a small start charge. The server pages list every price. An agent without an Apify account can buy a prepaid token with USDC over x402, with Skyfire or with a US card at [agi.apify.com](https://agi.apify.com).
 
+## The bids by email
+
+Contractors who want the new bids in their inbox each morning can use [Talcoe Bid Alerts](https://talcoe.com/bids). You pick your trades and states, and the first 14 days are free with no card. The site lists open bids by trade and by state, for example [janitorial bids](https://talcoe.com/bids/janitorial) and [bids in Texas](https://talcoe.com/bids/texas).
+
+An AI agent can start that trial for the person it works for. The steps are in [talcoe.com/llms.txt](https://talcoe.com/llms.txt).
+
 ## Registry
 
 The `server.json` files in `servers/` are the listings published to the [official MCP Registry](https://registry.modelcontextprotocol.io) under `io.github.musama000/*`.

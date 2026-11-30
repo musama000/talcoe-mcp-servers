@@ -39,6 +39,10 @@ Apify's MCP server adds four helper tools that read run status and results. Each
 - "Show open cybersecurity RFPs in Georgia, then the federal awards under NAICS 541512 in Georgia."
 - "Which small businesses won Phase II SBIR awards from the Air Force in Ohio this year?"
 
+## The same bids by email
+
+[Talcoe Bid Alerts](https://talcoe.com/bids) emails a contractor the new bids that match their trades and states each morning. The first 14 days are free and need no card. An AI agent can start the trial for the person it works for, and [talcoe.com/llms.txt](https://talcoe.com/llms.txt) has the steps.
+
 ## Source actors
 
 - [Government Bids & RFPs Scraper](https://apify.com/talcoe/us-government-bids-rfps)
