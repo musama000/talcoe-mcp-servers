@@ -57,4 +57,5 @@ jobs:
           set -euo pipefail
           case "$STATUS" in deprecated|deleted) ;; *) echo "status must be deprecated or deleted"; exit 1 ;; esac
           case "$NAME" in io.github.musama000/*) ;; *) echo "only our own servers"; exit 1 ;; esac
-          ./mcp-publisher status --status "$STATUS" --all-versions --message "$MESSAGE" "$NAME"
+          # the tool asks "Continue? [y/N]" before it changes anything
+          echo y | ./mcp-publisher status --status "$STATUS" --all-versions --message "$MESSAGE" "$NAME"
