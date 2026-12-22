@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.musama000/talcoe-government-bids",
+  "title": "Talcoe Government Bids",
+  "description": "Search public US bids and SAM.gov notices by trade, state or deadline. No account required.",
+  "version": "1.0.0",
+  "websiteUrl": "https://talcoe.com/apps/claude",
+  "repository": {
+    "url": "https://github.com/musama000/talcoe-mcp-servers",
+    "source": "github",
+    "subfolder": "servers/talcoe-government-bids"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://talcoe.com/api/mcp?src=mcp"
+    }
+  ]
+}
