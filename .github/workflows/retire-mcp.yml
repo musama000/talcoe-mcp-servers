@@ -1,0 +1,60 @@
+name: Retire a server in the MCP Registry
+
+# Run by hand when a server's source is gone: sets the status of every version of one server.
+# Auth is GitHub OIDC, the same as the publish workflow, so no secret is stored anywhere.
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Full server name, for example io.github.musama000/rental-listings"
+        required: true
+      status:
+        description: "deprecated or deleted"
+        required: true
+        default: deprecated
+      message:
+        description: "Why, shown in the registry"
+        required: true
+
+jobs:
+  retire:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.16
+    steps:
+      - name: Install cosign
+        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+
+      - name: Download and verify mcp-publisher
+        run: |
+          set -euo pipefail
+          os="$(uname -s | tr '[:upper:]' '[:lower:]')"
+          arch="$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')"
+          archive="mcp-publisher_${os}_${arch}.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+          rm -f "$archive" "$archive.sigstore.json"
+
+      - name: Authenticate to MCP Registry
+        run: ./mcp-publisher login github-oidc
+
+      - name: Set the status of every version
+        env:
+          NAME: ${{ inputs.name }}
+          STATUS: ${{ inputs.status }}
+          MESSAGE: ${{ inputs.message }}
+        run: |
+          set -euo pipefail
+          case "$STATUS" in deprecated|deleted) ;; *) echo "status must be deprecated or deleted"; exit 1 ;; esac
+          case "$NAME" in io.github.musama000/*) ;; *) echo "only our own servers"; exit 1 ;; esac
+          ./mcp-publisher status --status "$STATUS" --all-versions --message "$MESSAGE" "$NAME"

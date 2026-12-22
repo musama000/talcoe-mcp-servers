@@ -1,6 +1,6 @@
 # Talcoe MCP servers
 
-Remote MCP servers that give AI agents public web data: government bids, council agendas, business registries, YouTube, job postings, startups and rentals. Each server is a set of [Talcoe actors on Apify](https://apify.com/talcoe) loaded into Apify's hosted MCP server, so there is nothing to install or run.
+Remote MCP servers that give AI agents public web data: government bids, council agendas, business registries, YouTube, job postings and startups. Each server is a set of [Talcoe actors on Apify](https://apify.com/talcoe) loaded into Apify's hosted MCP server, so there is nothing to install or run.
 
 | Server | Ask it | Tools inside |
 |---|---|---|
@@ -10,7 +10,6 @@ Remote MCP servers that give AI agents public web data: government bids, council
 | [YouTube Data](servers/youtube-data) | "Pull the transcript of this video and summarize it." | Search, video details, transcripts with timestamps, comments, every video on a channel |
 | [Job Postings](servers/job-postings) | "Find remote platform engineer roles paying at least $160k." | Open roles from Greenhouse, Lever, Ashby, Workday, SmartRecruiters, USAJOBS and remote boards |
 | [Y Combinator Companies](servers/yc-companies) | "Which Winter 2025 companies in industrials are hiring?" | The YC company directory by batch, industry, status and hiring |
-| [Rental Listings](servers/rental-listings) | "Find pet friendly two bedroom apartments in Austin under $1,800." | Zumper rental listings with rent, beds, baths and pet policy |
 
 ## Connect
 
