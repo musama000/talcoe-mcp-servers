@@ -28,7 +28,7 @@ Send your Apify API token as `Authorization: Bearer <token>`. Setup for Claude C
 
 | Tool | Returns | Price |
 |---|---|---|
-| `talcoe--public-meeting-agendas` | Agenda items from city councils, county boards and school boards on Legistar, BoardDocs and CivicClerk, filtered by jurisdiction, keyword and date window | $0.005 per item |
+| `talcoe--public-meeting-agendas` | Agenda items from city councils, county boards and school boards on 11 agenda systems (Legistar, BoardDocs, CivicClerk, eSCRIBE, NovusAGENDA, BoardBook, iQM2, PrimeGov, Municode Meetings, Simbli eBoard and Diligent Community), filtered by jurisdiction, keyword and date window | $0.005 per item |
 | `talcoe--boarddocs-agendas` | School board agenda items from BoardDocs portals, filtered by district, committee, date range and keyword, with optional item text and attachment links | $0.015 per item |
 
 Apify's MCP server adds four helper tools that read run status and results. Each run also carries a small start charge.

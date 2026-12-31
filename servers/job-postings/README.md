@@ -48,10 +48,10 @@ Apify's MCP server adds four helper tools that read run status and results. Each
 
 ## Source actors
 
-- [Greenhouse Jobs Scraper](https://apify.com/talcoe/greenhouse-jobs)
-- [Lever Jobs Scraper](https://apify.com/talcoe/lever-jobs)
-- [Ashby Jobs Scraper](https://apify.com/talcoe/ashby-jobs)
-- [Workday Jobs Scraper](https://apify.com/talcoe/workday-jobs)
-- [SmartRecruiters Jobs Scraper](https://apify.com/talcoe/smartrecruiters-jobs)
-- [USAJOBS Federal Jobs Scraper](https://apify.com/talcoe/usajobs)
-- [Remote Jobs Aggregator](https://apify.com/talcoe/remote-jobs-aggregator)
+- [Greenhouse Jobs Scraper: Search 600 Company Boards](https://apify.com/talcoe/greenhouse-jobs)
+- [Lever Jobs Scraper: Open Roles by Company or Keyword](https://apify.com/talcoe/lever-jobs)
+- [Ashby Jobs Scraper: Open Roles with Salary Ranges](https://apify.com/talcoe/ashby-jobs)
+- [Workday Jobs Scraper: Search Any Workday Careers Site](https://apify.com/talcoe/workday-jobs)
+- [SmartRecruiters Jobs Scraper: Search Open Roles by Company](https://apify.com/talcoe/smartrecruiters-jobs)
+- [USAJOBS Federal Jobs Scraper by Series, Grade](https://apify.com/talcoe/usajobs)
+- [Remote Jobs Aggregator (RemoteOK + We Work Remotely)](https://apify.com/talcoe/remote-jobs-aggregator)

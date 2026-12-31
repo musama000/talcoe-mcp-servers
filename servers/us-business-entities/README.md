@@ -40,4 +40,4 @@ Apify's MCP server adds four helper tools that read run status and results. Each
 
 ## Source actor
 
-- [US Business Entity Search: CO, NY, OR, CT State Registries](https://apify.com/talcoe/us-business-entity-search)
+- [Secretary of State Business Entity Search: CO, NY, OR, CT](https://apify.com/talcoe/us-business-entity-search)

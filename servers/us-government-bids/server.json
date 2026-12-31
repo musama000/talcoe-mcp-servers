@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.musama000/us-government-bids",
   "title": "US Government Bids",
-  "description": "Open US government bids and RFPs from SAM.gov and state and city portals, plus federal awards.",
-  "version": "1.0.0",
+  "description": "Open US government bids and RFPs from SAM.gov, Bonfire, PlanetBids and state portals, plus awards.",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/talcoe/us-government-bids-rfps",
   "repository": {
     "url": "https://github.com/musama000/talcoe-mcp-servers",

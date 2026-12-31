@@ -53,5 +53,5 @@ Apify's MCP server adds four helper tools that read run status and results. Each
 - [YouTube Transcript API: Channels, Playlists, SRT, VTT](https://apify.com/talcoe/youtube-transcripts)
 - [YouTube Comments Scraper: Comments, Replies and Likes](https://apify.com/talcoe/youtube-comments)
 - [YouTube Channel Scraper: All Videos, Views and Duration](https://apify.com/talcoe/youtube-channel-videos)
-- [YouTube Video Search Scraper with Filters](https://apify.com/talcoe/youtube-search-videos)
-- [YouTube Video Details Scraper with Views, Likes and Chapters](https://apify.com/talcoe/youtube-video-details)
+- [YouTube Search Scraper for Videos by Keyword, Date and Length](https://apify.com/talcoe/youtube-search-videos)
+- [YouTube Video Details Scraper: Views, Likes, Tags, Chapters](https://apify.com/talcoe/youtube-video-details)

@@ -42,4 +42,4 @@ Apify's MCP server adds four helper tools that read run status and results. Each
 
 ## Source actor
 
-- [Y Combinator Companies Scraper](https://apify.com/talcoe/yc-companies)
+- [Y Combinator Companies Scraper with Founders and Batch Filters](https://apify.com/talcoe/yc-companies)
